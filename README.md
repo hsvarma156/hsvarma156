@@ -1,11 +1,14 @@
-<div align="center">Hi, I'm Hari Satya Varma Sangani 👋
+<div align="center">
+Hi, I'm Hari Satya Varma Sangani 👋
 Full Stack Developer | MERN Stack | React Native & Expo
 Building scalable web and mobile applications, secure APIs, and business-focused digital products.
 <p>
   <a href="https://www.linkedin.com/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:hsvarma156@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/hsvarma156"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p></div>👨‍💻 About Me
+</p></div>
+
+👨‍💻 About Me
 I'm a Full Stack Developer with 3+ years of professional experience building web and mobile applications using the MERN stack and React Native with Expo.
 - 💼 Currently working as a Full Stack Developer at Spondias India Private Limited.
 - 🧩 Previously worked at Makers Mind Soft Solutions Pvt. Ltd.
@@ -15,6 +18,7 @@ I'm a Full Stack Developer with 3+ years of professional experience building web
 - 💳 Experienced with payment gateway integration and end-to-end application workflows.
 - ⚙️ Interested in clean architecture, performance optimization, and maintainable code.
 - 🤝 Open to meaningful engineering collaborations and challenging development opportunities.
+  
 🎯 Current Focus
 - Advanced React.js and reusable component architecture
 - React Native and Expo application development
@@ -23,6 +27,7 @@ I'm a Full Stack Developer with 3+ years of professional experience building web
 - Secure authentication and multi-role authorization
 - CI/CD workflows and deployment practices
 - TypeScript and production-ready application architecture
+  
 🛠️ Technical Skills
 Frontend
 <p>
@@ -40,8 +45,10 @@ Frontend
 </p>Tools & Platforms
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,postman,docker,githubactions,vscode,firebase" alt="Tools">
-</p>Additional Skills
+</p>
+Additional Skills
 REST API Design · JWT Authentication · RBAC · OAuth 2.0 · Payment Gateway Integration · AsyncStorage · Context API · Agile/Scrum · Code Reviews
+
 🚀 Selected Work & Project Experience
 The following are summaries of professional work. Company-owned source code and confidential implementation details are not published here.
 
@@ -64,13 +71,7 @@ Tech: MERN Stack · React Native · REST APIs · MongoDB
 - Developed cross-platform mobile application features for menu browsing, customization, cart management, and order tracking.
 - Worked on authentication, payment integration, and backend API connectivity.
 Tech: React Native · Expo · Node.js · Express.js · MongoDB
-📌 Public Portfolio Projects
-Use this section for independently built repositories that you are comfortable sharing publicly.
-Project	Description	Repository
-MERN Role-Based Admin Dashboard	Multi-role admin panel with authentication and protected routes	Add repository
-React Native Demo App	Expo app demonstrating navigation, state management, and API integration	Add repository
-REST API Starter	Node.js and Express API with validation and authentication patterns	Add repository
-Replace these placeholders with your own public repositories after creating and publishing the projects.
+
 📊 GitHub Statistics
 <div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=hsvarma156&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hsvarma156&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"><img src="https://streak-stats.demolab.com?user=hsvarma156&theme=tokyonight&hide_border=true" alt="GitHub streak"></div>📈 Contribution Graph
@@ -81,8 +82,11 @@ Replace these placeholders with your own public repositories after creating and 
   <a href="mailto:hsvarma156@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/hsvarma156"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>📍 Kakinada, Andhra Pradesh, India
+</p>
+
+📍 Kakinada, Andhra Pradesh, India
 💬 Languages: English · Telugu
-<div align="center">⭐ Thanks for visiting my profile!
+<div align="center">
+⭐ Thanks for visiting my profile!
 Let's build something useful together.
 </div>
